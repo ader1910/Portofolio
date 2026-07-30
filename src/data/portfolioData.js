@@ -9,7 +9,7 @@ export const personalInfo = {
   github: "https://github.com",
   linkedin: "https://linkedin.com",
   portfolioUrl: "https://ade-rahman.dev",
-  avatarUrl: "/ade_real_portrait.jpg",
+  avatarUrl: "/ade_portrait.png",
   aiAvatarUrl: "/ade_portrait.png",
   resumeUrl: "#resume",
 };
